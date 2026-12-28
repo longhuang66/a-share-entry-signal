@@ -1,0 +1,4 @@
+data/
+watchlist.txt
+__pycache__/
+*.pyc
